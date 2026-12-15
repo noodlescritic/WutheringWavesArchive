@@ -23,7 +23,7 @@
 | **Version 3.6** | 🔴 **65 GB (+5)** | 🟢 **110 GB (-5)** | 🔴 **160 GB (+5)** |
 | **Version 3.7** | 🟢 **60 GB (-5)** | 🟢 **100 GB (-10)** | 🟢 **150 GB (-10)** |
 | **Version 3.8** | 60 GB | 100 GB | 🔴 **155 GB (+5)** |
-| **Version 4.0** | 🔴 **65 GB (+5)** | 🔴 **115 GB (+15)** | 🟢 **115 GB (-35)** |
+| **Version 4.0** | 🔴 **65 GB (+5)** | 🔴 **115 GB (+15)** | 🟢 **115 GB (-40)** |
 
 🔴 = storage increase · 🟢 = storage decrease · 🆕 = platform first supported
 
